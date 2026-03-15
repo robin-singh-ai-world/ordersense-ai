@@ -11,6 +11,18 @@ The system combines Python-based data analysis with a local Large Language Model
 * Works fully locally using Ollama and Phi3
 * Interactive analysis through Jupyter notebooks
 
+## Architecture
+
+Orders CSV
+   ↓
+Pandas Analytics
+   ↓
+Prompt Builder
+   ↓
+Ollama (Phi3)
+   ↓
+AI Insights
+
 ## Tech Stack
 
 * Python
